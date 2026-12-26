@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Motor Check</title>
-<link rel="stylesheet" href="style.css"></head>
-<body><nav>⚙️ Motor Check<span><a href="index.html">Home</a><a href="how.html">How it works</a><a href="results.html">Results</a></span></nav><main>
+<link rel="stylesheet" href="style.css?v=2"></head>
+<body><nav>⚙️ Motor Check<span><a href="./">Home</a><a href="how">How it works</a><a href="results">Results</a></span></nav><main>
 <h1>Motor fault check</h1>
 <p>Your phone reads vibration with its accelerometer and classifies it on the phone, using a neural network trained in Edge Impulse.</p>
 <button id="live" disabled>Start live check</button>
@@ -10,6 +10,9 @@
 <p id="msg" role="status">Loading the model...</p>
 <div class="stage"><canvas id="wave" width="760" height="210" aria-label="Vibration graph"></canvas><small id="wavenote">Preview animation, not sensor data</small></div>
 <div class="res"><div class="r" id="a">Motor<b>-</b></div><div class="r" id="b">Condition<b>-</b></div><div class="r" id="c">Problem<b>-</b></div></div>
+<div class="stats"><div><b>6</b>motor conditions</div><div><b>86.9%</b>validation accuracy</div><div><b>2 s</b>per reading</div></div>
+<section class="algo"><h2 style="margin-top:0">Machine learning algorithm</h2><p>A feed-forward neural network, trained in Edge Impulse on spectral features of vibration.</p>
+<div class="layers"><div><b>39</b>input features</div><div><b>20</b>neurons, first hidden layer</div><div><b>10</b>neurons, second hidden layer</div><div><b>6</b>output conditions</div></div></section>
 <div id="qr"></div>
 <p>Scan to open on your phone</p>
 </main>
